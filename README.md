@@ -1,1 +1,0 @@
-# bgc-yuvrajsingh-spss-project
